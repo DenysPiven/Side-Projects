@@ -2,7 +2,7 @@
 
 One page that links to all my public projects: https://denyspiven.github.io/Side-Projects/
 
-Projects with a site come first, each with a preview and its own colours. Repositories without a site follow, grouped by topic.
+Projects with a site come first, newest year first. Repositories without a site follow, grouped by topic.
 
 ## Add a project
 
