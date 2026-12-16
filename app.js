@@ -59,7 +59,7 @@ function renderMenu() {
 function renderPreviews() {
   images = live.map(({ repo, localized }, i) =>
     el("img", { alt: "", width: 1600, height: 1000, decoding: "async", fetchPriority: i ? "low" : "high",
-      src: `shots/${repo}${localized ? `.${lang}` : ""}.webp?v=3` }));
+      src: `shots/${repo}${localized ? `.${lang}` : ""}.webp?v=4` }));
   stage.replaceChildren(...images);
 }
 
