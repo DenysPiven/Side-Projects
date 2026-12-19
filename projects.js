@@ -1,7 +1,7 @@
 // Projects with a site: newest year first, then by how much I use them.
 // Previews are 16:10: shots/<repo>.webp, or shots/<repo>.<lang>.webp when `localized` is set.
 export const live = [
-  { year: 2026, repo: "Board-Game", name: "Battle of Castles", localized: true,
+  { year: 2026, repo: "Battle-of-Castles-Board-Game", name: "Battle of Castles", localized: true,
     en: "My own two-player board game: place arrow tiles, flip the rival's. Play a bot or a friend online.",
     uk: "Моя власна настілка на двох: став плитки зі стрілками й перевертай чужі. Гра з ботом або з другом онлайн." },
   { year: 2026, repo: "Apartment-Tour", name: "Apartment Tour",
