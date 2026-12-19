@@ -48,6 +48,7 @@ export const live = [
 // Repositories by topic: [year, repo, name, English text, Ukrainian text].
 export const code = [
   { en: "Tools I use", uk: "Мої інструменти", items: [
+    [2026, "Claudepool", "Claudepool", "macOS menu-bar app that shows each Claude Code chat as a pixel character with its status", "Програма в рядку меню macOS: кожен чат Claude Code як піксельний персонаж зі своїм станом"],
     [2026, "Switcher", "Switcher", "Fixes words typed in the wrong keyboard layout on macOS", "Виправляє слова, набрані не в тій розкладці на macOS"],
     [2026, "Stop-Doom-Scroll", "Stop Doom Scroll", "Chrome extension that removes short video feeds", "Розширення Chrome, що прибирає стрічки коротких відео"],
     [2026, "Video-Downloader", "Video Downloader", "Chrome extension that saves videos from open tabs", "Розширення Chrome, що зберігає відео з відкритих вкладок"],
