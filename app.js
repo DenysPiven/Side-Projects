@@ -1,4 +1,4 @@
-import { live, code } from "./projects.js?v=10";
+import { live, code } from "./projects.js?v=11";
 
 const GITHUB = "https://github.com/DenysPiven/";
 const PAGES = "https://denyspiven.github.io/";
